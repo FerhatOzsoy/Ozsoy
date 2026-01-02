@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Özsoy Otomotiv | 2. El Ticari & Binek Araçlar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue-dark: #0C2140;
+      --blue-mid: #153463;
+      --blue-light: #1f416f;
+      --accent: #FFC83D;
+      --text-main: #ffffff;
+      --text-muted: #9DA5B2;
+      --card-bg: #132743;
+      --border-soft: #223555;
+      --radius: 10px;
+      --shadow-soft: 0 20px 30px rgba(0,0,0,0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(180deg, var(--blue-mid) 0%, var(--blue-dark) 50%, #050812 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* HEADER --------------------------------------------------- */
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(18px);
+      background: rgba(6, 14, 29, 0.92);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .logo {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 18px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav {
+      display: flex;
+      gap: 24px;
+      font-size: 14px;
+    }
+
+    .nav a {
+      opacity: .8;
+    }
+
+    .nav a:hover {
+      opacity: 1;
+    }
+
+    .btn-whatsapp {
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: #25D366;
+      color: #02101b;
+      font-size: 14px;
+      font-weight: 600;
+      margin-left: 10px;
+    }
+
+    /* HERO --------------------------------------------------- */
+
+    .hero {
+      padding: 50px 0 40px;
+      background: radial-gradient(circle at top left, var(--blue-light), transparent 60%);
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(4, 204, 132, 0.08);
+      color: #7BECC5;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 32px;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .hero-sub {
+      font-size: 14px;
+      color: var(--text-muted);
+      max-width: 420px;
+      margin-bottom: 22px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .btn-primary {
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #1c1300;
+      font-weight: 600;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .btn-secondary {
+      padding: 11px 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: transparent;
+      color: var(--text-main);
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .hero-meta {
+      display: flex;
+      gap: 24px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .meta-item strong {
+      display: block;
+      font-size: 13px;
+      color: #fff;
+      margin-bottom: 3px;
+    }
+
+    .hero-car {
+      position: relative;
+    }
+
+    .hero-car img {
+      width: 100%;
+      max-width: 520px;
+      display: block;
+      border-radius: 16px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-tag {
+      position: absolute;
+      left: 14px;
+      top: 14px;
+      padding: 6px 12px;
+      background: rgba(3,4,8,0.78);
+      border-radius: 999px;
+      font-size: 12px;
+    }
+
+    /* SEARCH BAR ---------------------------------------------- */
+
+    .search-bar {
+      margin-top: 30px;
+      background: rgba(9, 19, 41, 0.95);
+      border-radius: 14px;
+      padding: 12px;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0,1fr));
+      gap: 10px;
+      border: 1px solid rgba(255,255,255,0.04);
+    }
+
+    .search-field label {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .search-field select,
+    .search-field input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: #09152b;
+      color: #fff;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .search-field input::placeholder {
+      color: #5E6A80;
+    }
+
+    .search-btn {
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .search-btn button {
+      width: 100%;
+    }
+
+    /* FEATURE CARDS ------------------------------------------- */
+
+    .feature-section {
+      padding: 40px 0 10px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 18px;
+    }
+
+    .feature-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      padding: 20px;
+      border: 1px solid rgba(255,255,255,0.04);
+      min-height: 140px;
+    }
+
+    .feature-card-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .feature-card-text {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .feature-card-link {
+      font-size: 13px;
+      color: var(--accent);
+    }
+
+    /* VEHICLE GRID -------------------------------------------- */
+
+    .vehicles {
+      padding: 20px 0 50px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+    }
+
+    .section-header small {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .vehicle-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 18px;
+    }
+
+    .vehicle-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.04);
+    }
+
+    .vehicle-card img {
+      width: 100%;
+      display: block;
+      height: 170px;
+      object-fit: cover;
+    }
+
+    .vehicle-body {
+      padding: 14px 16px 16px;
+    }
+
+    .vehicle-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .vehicle-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .vehicle-price {
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .vehicle-body .btn-secondary {
+      width: 100%;
+      text-align: center;
+      border-radius: 999px;
+      font-size: 13px;
+      padding: 8px 0;
+    }
+
+    /* FOOTER -------------------------------------------------- */
+
+    .footer {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 20px 0 30px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-col-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .footer ul { list-style: none; padding: 0; margin: 0; }
+    .footer li { margin-bottom: 4px; }
+
+    /* RESPONSIVE ---------------------------------------------- */
+
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+      .search-bar {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+      }
+      .feature-grid,
+      .vehicle-grid {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        height: auto;
+        padding: 10px 0;
+      }
+      .nav { flex-wrap: wrap; gap: 12px; }
+      .search-bar {
+        grid-template-columns: 1fr;
+      }
+      .feature-grid,
+      .vehicle-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo"><span>ÖZSOY</span> OTOMOTİV</div>
+    <nav class="nav">
+      <a href="#stok">Stoklarımız</a>
+      <a href="#ticari">Ticari Araçlar</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#iletisim">İletişim</a>
+      <a href="https://wa.me/905304690583" class="btn-whatsapp">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <div class="badge">1989’dan bugüne güvenilir ticaret</div>
+      <h1 class="hero-title">2. El Ticari & Binek Araçlarda Doğru Adres</h1>
+      <p class="hero-sub">
+        Ekspertiz raporlu, şeffaf kilometre bilgili ve noter onaylı satış süreciyle
+        ticari ve binek araç alım satımında yanınızdayız.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary">Tüm İlanları Gör</button>
+        <button class="btn-secondary">WhatsApp’tan Hızlı Teklif</button>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item">
+          <strong>+250</strong>
+          Aktif ilan
+        </div>
+        <div class="meta-item">
+          <strong>%100</strong>
+          Şeffaf KM & Ekspertiz
+        </div>
+        <div class="meta-item">
+          <strong>Maltepe</strong>
+          İstanbul Showroom
+        </div>
+      </div>
+
+      <!-- Search bar -->
+      <form class="search-bar">
+        <div class="search-field">
+          <label>Marka</label>
+          <select>
+            <option>Tümü</option>
+            <option>Ford</option>
+            <option>Fiat</option>
+            <option>Mitsubishi</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <label>Model</label>
+          <input type="text" placeholder="Transit, Ducato, Elantra...">
+        </div>
+        <div class="search-field">
+          <label>Yıl</label>
+          <input type="text" placeholder="2016 - 2024">
+        </div>
+        <div class="search-field">
+          <label>Fiyat Aralığı</label>
+          <input type="text" placeholder="500.000 - 1.500.000 ₺">
+        </div>
+        <div class="search-btn">
+          <button class="btn-primary" type="submit">Araç Bul</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="hero-car">
+      <span class="hero-tag">Günün Fırsatı</span>
+      <img src="https://via.placeholder.com/900x550/ffc83d/000000?text=Ara%C3%A7+Foto%C4%9Fraf%C4%B1" alt="Günün Fırsatı">
+    </div>
+  </div>
+</section>
+
+<section class="feature-section">
+  <div class="container feature-grid">
+    <div class="feature-card">
+      <div class="feature-card-title">Ekspertizli Araçlar</div>
+      <p class="feature-card-text">
+        Tüm araçlarımız detaylı ekspertiz raporu ve km sorgu çıktısıyla birlikte teslim edilir.
+      </p>
+      <a href="#" class="feature-card-link">Detayları Gör</a>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-title">Ticari & Filolara Özel</div>
+      <p class="feature-card-text">
+        Kamyonet, frigorifik, panelvan ve filo çözümleri için özel stok ve fiyat avantajları.
+      </p>
+      <a href="#" class="feature-card-link">Ticari Araçlar</a>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-title">Sahibinden İlanlarımız</div>
+      <p class="feature-card-text">
+        Sahibinden.com üzerindeki tüm ilanlarımızı tek ekranda inceleyin, hızlıca teklif isteyin.
+      </p>
+      <a href="#" class="feature-card-link">İlanları Listele</a>
+    </div>
+  </div>
+</section>
+
+<section class="vehicles" id="stok">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Güncel Araç Stoklarımız</h2>
+        <small>Stoklarımız günlük olarak güncellenmektedir.</small>
+      </div>
+      <button class="btn-secondary">Tüm Stoku Gör</button>
+    </div>
+
+    <div class="vehicle-grid">
+      <!-- Araç Kartı 1 -->
+      <article class="vehicle-card">
+        <img src="https://via.placeholder.com/600x400/111827/ffffff?text=Ford+Transit+Custom" alt="">
+        <div class="vehicle-body">
+          <div class="vehicle-title">Ford Transit Custom 2.0 TDCi</div>
+          <div class="vehicle-meta">
+            <span>2018 • 145.000 km</span>
+            <span>Dizel • Manuel</span>
+          </div>
+          <div class="vehicle-price">₺ 875.000</div>
+          <button class="btn-secondary">İlanı Gör</button>
+        </div>
+      </article>
+
+      <!-- Araç Kartı 2 -->
+      <article class="vehicle-card">
+        <img src="https://via.placeholder.com/600x400/111827/ffffff?text=Hyundai+Elantra" alt="">
+        <div class="vehicle-body">
+          <div class="vehicle-title">Hyundai Elantra 1.6 CRDi Elite</div>
+          <div class="vehicle-meta">
+            <span>2017 • 178.000 km</span>
+            <span>Dizel • Otomatik</span>
+          </div>
+          <div class="vehicle-price">₺ 629.000</div>
+          <button class="btn-secondary">İlanı Gör</button>
+        </div>
+      </article>
+
+      <!-- Araç Kartı 3 -->
+      <article class="vehicle-card">
+        <img src="https://via.placeholder.com/600x400/111827/ffffff?text=Mitsubishi+FE+711" alt="">
+        <div class="vehicle-body">
+          <div class="vehicle-title">Mitsubishi FE 711 Soğutuculu</div>
+          <div class="vehicle-meta">
+            <span>2011 • 320.000 km</span>
+            <span>Dizel • Manuel</span>
+          </div>
+          <div class="vehicle-price">₺ 1.150.000</div>
+          <button class="btn-secondary">İlanı Gör</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="iletisim">
+  <div class="container footer-inner">
+    <div>
+      <div class="footer-col-title">Özsoy Otomotiv</div>
+      <p>2. El Ticari & Binek Araç Alım Satım • Maltepe / İstanbul</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Menü</div>
+      <ul>
+        <li><a href="#stok">Stoklarımız</a></li>
+        <li><a href="#hakkimizda">Hakkımızda</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">İletişim</div>
+      <ul>
+        <li>Tel: 0 (530) 469 05 83</li>
+        <li>Adres: Zümrütevler Mah. Eski Üsküdar Cad. Maltepe / İstanbul</li>
+        <li><a href="https://wa.me/905304690583">WhatsApp ile yazın</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
