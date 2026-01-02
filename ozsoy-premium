@@ -1,0 +1,108 @@
+{
+  "version": "0.4",
+  "title": "Özsoy Otomotiv — Premium Vitrin (Liquid Glass)",
+  "type": "page",
+  "content": [
+    {
+      "id": "heroSection",
+      "elType": "section",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": { "unit": "px", "size": 1180 },
+        "padding": { "unit": "px", "top": 0, "right": 0, "bottom": 0, "left": 0, "isLinked": true },
+        "css_classes": "oz-hero"
+      },
+      "elements": [
+        {
+          "id": "heroColumn",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": { "unit": "px", "top": 0, "right": 0, "bottom": 0, "left": 0, "isLinked": true }
+          },
+          "elements": [
+            {
+              "id": "globalStyleHtml",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<style>\n:root{--oz-bg:#070A0F;--oz-ink:#E9EDF5;--oz-dim:rgba(233,237,245,.78);--oz-gold:#D9B56F;--oz-glass:rgba(255,255,255,.08);--oz-glass2:rgba(255,255,255,.12);--oz-line:rgba(255,255,255,.14);--oz-shadow:0 30px 90px rgba(0,0,0,.55)}\nhtml{scroll-behavior:smooth}\nbody{background:var(--oz-bg);color:var(--oz-ink)}\n.oz-hero{min-height:92vh;position:relative;overflow:hidden}\n.oz-hero:before{content:\"\";position:absolute;inset:-2px;background:\nradial-gradient(1000px 600px at 20% 20%, rgba(217,181,111,.18), transparent 60%),\nradial-gradient(900px 500px at 80% 30%, rgba(120,160,255,.16), transparent 65%),\nlinear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.70));\nz-index:1}\n.oz-hero-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center;filter:saturate(1.05) contrast(1.08) brightness(.75)}\n.oz-hero-bg:after{content:\"\";position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.72))}\n.oz-wrap{position:relative;z-index:2;padding:52px 18px 40px}\n.oz-top{display:flex;align-items:center;justify-content:space-between;gap:18px}\n.oz-logo{display:flex;align-items:center;gap:12px}\n.oz-logo img{height:46px;width:auto;display:block;filter:drop-shadow(0 14px 30px rgba(0,0,0,.55))}\n.oz-nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}\n.oz-nav a{color:rgba(233,237,245,.86);text-decoration:none;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;opacity:.92}\n.oz-nav a:hover{opacity:1;color:#fff}\n.oz-glass{margin-top:56px;max-width:760px;background:linear-gradient(180deg,var(--oz-glass2),var(--oz-glass));border:1px solid var(--oz-line);border-radius:22px;box-shadow:var(--oz-shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);padding:30px 28px}\n.oz-eyebrow{display:flex;align-items:center;gap:10px;color:rgba(233,237,245,.70);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px}\n.oz-dot{width:7px;height:7px;border-radius:999px;background:var(--oz-gold);box-shadow:0 0 0 6px rgba(217,181,111,.14)}\n.oz-h1{margin:12px 0 10px;font-size:42px;line-height:1.08;letter-spacing:-.02em}\n.oz-sub{margin:0 0 18px;color:var(--oz-dim);font-size:16px;line-height:1.7}\n.oz-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}\n.oz-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 16px;border-radius:14px;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.02em}\n.oz-btn.primary{background:linear-gradient(135deg, rgba(217,181,111,.98), rgba(217,181,111,.78));color:#0b0f18}\n.oz-btn.primary:hover{filter:brightness(1.03)}\n.oz-btn.ghost{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff}\n.oz-btn.ghost:hover{background:rgba(255,255,255,.08)}\n.oz-stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}\n.oz-stat{min-width:140px}\n.oz-stat b{display:block;font-size:16px}\n.oz-stat span{display:block;color:rgba(233,237,245,.70);font-size:12px;margin-top:4px;letter-spacing:.06em;text-transform:uppercase}\n.oz-section{padding:70px 18px}\n.oz-container{max-width:1180px;margin:0 auto}\n.oz-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start}\n.oz-card{background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 22px 70px rgba(0,0,0,.45);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:26px}\n.oz-title{font-size:26px;line-height:1.2;margin:0 0 10px}\n.oz-text{color:rgba(233,237,245,.78);line-height:1.85;margin:0}\n.oz-list{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:10px}\n.oz-list li{display:flex;gap:10px;align-items:flex-start;color:rgba(233,237,245,.82)}\n.oz-bullet{width:10px;height:10px;border-radius:999px;background:rgba(217,181,111,.95);margin-top:7px;flex:0 0 10px}\n.oz-map{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}\n.oz-map iframe{width:100%;height:340px;display:block;filter:contrast(1.05) saturate(1.05)}\n.oz-footer{padding:28px 18px 36px;color:rgba(233,237,245,.62);text-align:center}\n/* Liquid Glass actions (mobile) */\n.oz-actions{position:fixed;right:14px;bottom:14px;display:none;flex-direction:column;gap:12px;z-index:9999}\n.oz-action{width:58px;height:58px;border-radius:999px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:900;box-shadow:0 14px 40px rgba(0,0,0,.50);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.12)}\n.oz-wa{background:linear-gradient(135deg,rgba(37,211,102,.95),rgba(18,155,73,.88));color:#06110a}\n.oz-call{background:linear-gradient(135deg,rgba(0,122,255,.95),rgba(0,70,170,.88));color:#07101f}\n@media(max-width:900px){.oz-grid{grid-template-columns:1fr}.oz-h1{font-size:34px}}\n@media(max-width:768px){.oz-actions{display:flex}.oz-glass{margin-top:44px;padding:26px 20px}.oz-nav{display:none}}\n</style>\n\n<!-- HERO BACKGROUND: Buradaki URL'yi premium bir showroom fotoğrafınla değiştir -->\n<div class=\"oz-hero-bg\" style=\"background-image:url('https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=2400&q=80');\"></div>\n\n<div class=\"oz-wrap oz-container\">\n  <div class=\"oz-top\">\n    <div class=\"oz-logo\">\n      <!-- LOGO: Buradaki URL'yi kendi logonla değiştir -->\n      <img src=\"https://www.ozsoyotomotiv.com/wp-content/uploads/ozsoy-logo.png\" alt=\"Özsoy Otomotiv\">\n    </div>\n\n    <div class=\"oz-nav\">\n      <a href=\"#manifesto\">Manifesto</a>\n      <a href=\"#services\">Hizmetler</a>\n      <a href=\"#contact\">İletişim</a>\n      <a href=\"https://ozsoyotomotiv.sahibinden.com/\" target=\"_blank\" rel=\"noopener\">Sahibinden</a>\n    </div>\n  </div>\n\n  <div class=\"oz-glass\">\n    <div class=\"oz-eyebrow\"><span class=\"oz-dot\"></span> 1989’dan beri</div>\n    <div class=\"oz-h1\">2. Elde Yeni Bir Başlangıç</div>\n    <p class=\"oz-sub\">Sıradan galeri sitesine benzemek zorunda değilsin. Seçici vitrin, şeffaf süreç, temiz iş. Biz bağırmayız, seçeriz.</p>\n\n    <div class=\"oz-cta\">\n      <a class=\"oz-btn primary\" href=\"#contact\">İletişime Geç</a>\n      <a class=\"oz-btn ghost\" href=\"https://ozsoyotomotiv.sahibinden.com/\" target=\"_blank\" rel=\"noopener\">Sahibinden İlanları</a>\n    </div>\n\n    <div class=\"oz-stats\">\n      <div class=\"oz-stat\"><b>35+ yıl</b><span>tecrübe</span></div>\n      <div class=\"oz-stat\"><b>Ekspertizli</b><span>şeffaf satış</span></div>\n      <div class=\"oz-stat\"><b>Seçici</b><span>stok yaklaşımı</span></div>\n    </div>\n  </div>\n</div>\n\n<!-- Mobile Liquid Glass Actions -->\n<div class=\"oz-actions\">\n  <a class=\"oz-action oz-wa\" href=\"https://wa.me/905304690583?text=Merhaba,%20Özsoy%20Otomotiv%20sitesinden%20yazıyorum.\" target=\"_blank\" rel=\"noopener\" aria-label=\"WhatsApp\">WA</a>\n  <a id=\"ozCall\" class=\"oz-action oz-call\" href=\"tel:+905304690583\" aria-label=\"Ara\">AR</a>\n</div>\n<script>\n(function(){\n  // Çalışma saatleri dışında arama butonunu pasifleştir (09:00-19:00)\n  var h=new Date().getHours();\n  if(h<9||h>=19){\n    var c=document.getElementById('ozCall');\n    if(c){c.style.opacity='.45';c.style.pointerEvents='none';c.title='Çalışma saatleri: 09:00 - 19:00';}\n  }\n})();\n</script>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "manifestoSection",
+      "elType": "section",
+      "settings": { "css_classes": "oz-section", "content_width": "boxed" },
+      "elements": [
+        {
+          "id": "manifestoCol",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "manifestoHtml",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div id=\"manifesto\" class=\"oz-container oz-grid\">\n  <div class=\"oz-card\">\n    <h2 class=\"oz-title\">Manifesto</h2>\n    <p class=\"oz-text\">Herkes satabilir. Az kişi temsil eder. Özsoy Otomotiv, vitrinini ürün gibi değil, itibar gibi taşır. Sessiz güç, seçici yaklaşım, şeffaf süreç.</p>\n    <ul class=\"oz-list\">\n      <li><span class=\"oz-bullet\"></span><span><b>Ekspertiz</b> ve geçmiş kontrolü, laf değil süreç.</span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Takas</b> ve değerleme, net ve adil.</span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Finans</b> ve sigorta opsiyonları, doğru yönlendirme.</span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Satış sonrası</b>, mesaj atınca kaybolmayan ekip.</span></li>\n    </ul>\n  </div>\n  <div class=\"oz-card\">\n    <h2 class=\"oz-title\">Kurumsal</h2>\n    <p class=\"oz-text\">Bu sayfa, ‘basit galeri sitesi’ şablonlarına benzemez. Çünkü sen de benzemiyorsun.</p>\n    <ul class=\"oz-list\">\n      <li><span class=\"oz-bullet\"></span><span>Premium vitrin dili</span></li>\n      <li><span class=\"oz-bullet\"></span><span>Cam (liquid glass) katmanlar</span></li>\n      <li><span class=\"oz-bullet\"></span><span>Mobilde bile tok his</span></li>\n      <li><span class=\"oz-bullet\"></span><span>Sahibinden’e temiz yönlendirme</span></li>\n    </ul>\n  </div>\n</div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "servicesSection",
+      "elType": "section",
+      "settings": { "css_classes": "oz-section", "content_width": "boxed" },
+      "elements": [
+        {
+          "id": "servicesCol",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "servicesHtml",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div id=\"services\" class=\"oz-container oz-grid\">\n  <div class=\"oz-card\">\n    <h2 class=\"oz-title\">Hizmetler</h2>\n    <p class=\"oz-text\">İşimiz sadece alım satım değil, süreci düzgün yönetmek.</p>\n    <ul class=\"oz-list\">\n      <li><span class=\"oz-bullet\"></span><span><b>Araç Alım</b> (hızlı değerlendirme, nakit opsiyon)</span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Araç Satış</b> (seçici stok, şeffaf bilgi)</span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Takas</b> (adil değerleme)</span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Kredi</b> (uygun plan seçenekleri)</span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Sigorta</b> (trafik/kasko yönlendirme)</span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Ekspertiz</b> (detaylı kontrol)</span></li>\n    </ul>\n  </div>\n\n  <div class=\"oz-card\">\n    <h2 class=\"oz-title\">Sahibinden Vitrin</h2>\n    <p class=\"oz-text\">Güncel ilanlarınızı tek tuşla açıyoruz. Site premium durur, satış kanalı direkt çalışır.</p>\n    <div style=\"margin-top:14px;display:flex;gap:12px;flex-wrap:wrap\">\n      <a class=\"oz-btn primary\" href=\"https://ozsoyotomotiv.sahibinden.com/\" target=\"_blank\" rel=\"noopener\">İlanları Gör</a>\n      <a class=\"oz-btn ghost\" href=\"#contact\">Bize Yaz</a>\n    </div>\n    <p class=\"oz-text\" style=\"margin-top:14px;color:rgba(233,237,245,.68)\">Not: Araç sistemi istemediğini söyledin. O yüzden burada sadece premium CTA var.</p>\n  </div>\n</div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "contactSection",
+      "elType": "section",
+      "settings": { "css_classes": "oz-section", "content_width": "boxed" },
+      "elements": [
+        {
+          "id": "contactCol",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "contactHtml",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div id=\"contact\" class=\"oz-container oz-grid\">\n  <div class=\"oz-card\">\n    <h2 class=\"oz-title\">İletişim</h2>\n    <p class=\"oz-text\">Gelip ‘vay’ dedirtmek kolay. Süreci düzgün yönetmek daha zor. Biz ikisini de yapıyoruz.</p>\n    <ul class=\"oz-list\" style=\"margin-top:16px\">\n      <li><span class=\"oz-bullet\"></span><span><b>Adres:</b> Zümrütevler Mahallesi, Eski Üsküdar Caddesi, Elifce Sokak No:16, Maltepe / İstanbul</span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Telefon:</b> <a style=\"color:#fff;text-decoration:none\" href=\"tel:+905304690583\">+90 530 469 05 83</a></span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>E-posta:</b> <a style=\"color:#fff;text-decoration:none\" href=\"mailto:iletisim@ozsoyotomotiv.com\">iletisim@ozsoyotomotiv.com</a></span></li>\n      <li><span class=\"oz-bullet\"></span><span><b>Çalışma:</b> Pazartesi - Cumartesi 09:00 - 19:00</span></li>\n    </ul>\n\n    <div style=\"margin-top:16px;display:flex;gap:12px;flex-wrap:wrap\">\n      <a class=\"oz-btn primary\" href=\"https://wa.me/905304690583?text=Merhaba,%20Özsoy%20Otomotiv%20sitesinden%20yazıyorum.\" target=\"_blank\" rel=\"noopener\">WhatsApp</a>\n      <a class=\"oz-btn ghost\" href=\"https://www.instagram.com/ozsoyikinciel/\" target=\"_blank\" rel=\"noopener\">Instagram</a>\n      <a class=\"oz-btn ghost\" href=\"https://www.facebook.com/ozsoyikinciel/\" target=\"_blank\" rel=\"noopener\">Facebook</a>\n    </div>\n  </div>\n\n  <div class=\"oz-map\">\n    <!-- Google Map: İstersen burayı kendi embed linkinle değiştir -->\n    <iframe loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\" src=\"https://www.google.com/maps?q=Z%C3%BCmr%C3%BCtevler%20Mahallesi%20Eski%20%C3%9Csk%C3%BCdar%20Caddesi%20Elifce%20Sokak%20No%3A16%20Maltepe%20%C4%B0stanbul&output=embed\"></iframe>\n  </div>\n</div>\n\n<div class=\"oz-footer\">© 2026 Özsoy Otomotiv • 2. Elde Yeni Bir Başlangıç</div>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "settings": {},
+  "metadata": {}
+}
